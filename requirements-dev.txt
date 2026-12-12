@@ -1,0 +1,4 @@
+# Herramientas de calidad (no hacen falta para entrenar)
+mypy
+pytest
+ruff

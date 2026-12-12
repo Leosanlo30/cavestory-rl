@@ -27,6 +27,16 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 ```
 
+## Control de calidad
+
+Cada push a `main` y cada pull request pasan por GitHub Actions: escaneo de secretos,
+lint y formato (`ruff`), tipos (`mypy`) y pruebas (`pytest`). Para ejecutarlo en local:
+
+```bash
+.venv/bin/pip install -r requirements-dev.txt
+.venv/bin/ruff check . && .venv/bin/ruff format --check . && .venv/bin/mypy && .venv/bin/pytest
+```
+
 ## Créditos
 
 - Cave Story es obra de Daisuke "Pixel" Amaya. Este repositorio no incluye archivos del juego.

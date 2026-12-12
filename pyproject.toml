@@ -1,0 +1,14 @@
+[tool.ruff]
+line-length = 100
+extend-exclude = ["engine", "game"]
+
+[tool.ruff.lint]
+# E/F: errores; I: orden de imports; B: fallos comunes; UP: sintaxis moderna
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+files = ["src", "tests"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
