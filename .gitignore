@@ -1,0 +1,11 @@
+# Archivos del juego: no son nuestros, no se publican
+/game/
+# Motor: se descarga con scripts/descargar.sh
+/engine/
+# Python
+.venv/
+__pycache__/
+# Resultados de entrenamiento
+/runs/
+/modelos/
+.DS_Store
