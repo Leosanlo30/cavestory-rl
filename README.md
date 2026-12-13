@@ -9,11 +9,15 @@ Una IA que aprende a vencer a jefes de Cave Story con aprendizaje por refuerzo.
 Entrenar una sola red neuronal que venza a varios jefes, y medir si lo que aprende
 con uno le ayuda con el siguiente.
 
+## Capítulos
+
+- [Capítulo 0: qué construimos y cómo aprende](docs/capitulo-00.md)
+
 ## Carpetas
 
 | Carpeta | Contenido |
 |---|---|
-| `lecciones/` | Explicaciones paso a paso: conceptos, ecuaciones y código |
+| `docs/` | El proceso por capítulos: conceptos, decisiones, capturas y fuentes |
 | `src/` | Entorno, red neuronal y entrenamiento |
 | `scripts/` | Descarga y preparación |
 | `engine/` | Motor doukutsu-rs (se descarga, no se incluye) |
@@ -25,6 +29,13 @@ con uno le ayuda con el siguiente.
 ./scripts/descargar.sh
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
+```
+
+Para jugar a mano, compila antes el motor (necesita Rust y CMake):
+
+```bash
+(cd engine && cargo build --release)
+./scripts/jugar.sh
 ```
 
 ## Control de calidad
